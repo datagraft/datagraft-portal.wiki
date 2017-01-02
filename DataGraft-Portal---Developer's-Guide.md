@@ -118,6 +118,24 @@ Below is the list of commands to run:
 
 ### Install Docker Compose
 
+Follow the installation instructions at https://docs.docker.com/compose/install/
+
+Below is the list of commands to run:
+
+    sudo -i
+    curl -L https://github.com/docker/compose/releases/download/1.8.0-rc2/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose
+    chmod +x /usr/local/bin/docker-compose
+    exit
+
+### Create a Docker group
+
+Run the following commands to create a Docker group. 
+
+    sudo groupadd docker
+    sudo usermod -aG docker ubuntu
+
+**NB!** You will need to restart your Ubuntu VirtualBox machine in order for these changes to take effect.
+
 # Development tools
 
 
