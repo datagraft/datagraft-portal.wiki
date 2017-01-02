@@ -87,8 +87,10 @@ Skip the Git, MySQL and PostgreSQL sections. This guide assumes that Git will be
 
 If you experience a Gem installation failure, the please follow the instructions at http://stackoverflow.com/questions/29317640/gem-install-rails-fails-on-ubuntu and run the following commands:
 
+'''
 rvm requirements
 sudo apt-get install build-essential bison openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libxml2-dev autoconf libc6-dev ncurses-dev automake libtool
+'''
 
 ## Docker installation
 
