@@ -1,7 +1,7 @@
 This developer's guide is intended for new developers contributing to the DataGraft Portal project. The guide covers development tools, relevant technologies and procedures for contributing your code. The guide assumes that your are using a Windows computer:
 
 * A Ubuntu virtual machine (VirtualBox) will be used for the run-time environment (Ruby on Rails and Docker).
-* The Windows environment will be used for development tools (editor and Git). 
+* The Windows environment will be used for development tools (text editor, Git client and text difference analyzer). 
 
 # Run-time environment (VirtualBox)
 
@@ -138,7 +138,13 @@ Run the following commands to create a Docker group.
 
 # Development tools
 
+The following developments tools are recommend for your Windows computer:
 
+* Brackets (text editor): http://brackets.io/
+* SourceTree (Git client): https://www.sourcetreeapp.com/
+* KDiff3 (text difference analyzer): https://sourceforge.net/projects/kdiff3/?source=typ_redirect
+
+Download and install the tools listed above.
 
 # Technologies
 
