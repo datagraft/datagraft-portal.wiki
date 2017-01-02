@@ -1,7 +1,7 @@
 This developer's guide is intended for new developers contributing to the DataGraft Portal project. The guide covers development tools, relevant technologies and procedures for contributing your code. The guide assumes that your are using a Windows computer:
 
 * A Ubuntu virtual machine (VirtualBox) will be used for the run-time environment (Ruby on Rails and Docker).
-* The Windows enviroment will be used for development tools. 
+* The Windows environment will be used for development tools (editor and Git). 
 
 # Run-time environment (VirtualBox)
 
@@ -78,6 +78,17 @@ The shared folder will be available in your Ubuntu VirtualBox under the folder:
 
 ## Ruby on Rails installation
 
+To install Ruby on Rails, please follow the **rvm** instructions at https://gorails.com/setup/ubuntu/14.04 and complete the sections:
+
+* Installing Ruby
+* Installing Rails
+
+Skip the Git, MySQL and PostgreSQL sections. This guide assumes that Git will be used on your Windows environment. Moreover, a PostgreSQL database service will be provided as a separate Docker Container.
+
+If you experience a Gem installation failure, the please follow the instructions at http://stackoverflow.com/questions/29317640/gem-install-rails-fails-on-ubuntu and run the following commands:
+
+rvm requirements
+sudo apt-get install build-essential bison openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libxml2-dev autoconf libc6-dev ncurses-dev automake libtool
 
 ## Docker installation
 
