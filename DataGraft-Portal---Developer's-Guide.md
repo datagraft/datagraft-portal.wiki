@@ -1,4 +1,7 @@
-This developer's guide is intended for new developers contributing to the DataGraft Portal project. The guide covers development tools, relevant technologies and procedures for contributing your code. The guide assumes that your are using a Windows computer. 
+This developer's guide is intended for new developers contributing to the DataGraft Portal project. The guide covers development tools, relevant technologies and procedures for contributing your code. The guide assumes that your are using a Windows computer:
+
+* A Ubuntu virtual machine (VirtualBox) will be used for the run-time environment (Ruby on Rails and Docker).
+* The Windows enviroment will be used for development tools. 
 
 # Run-time environment (VirtualBox)
 
