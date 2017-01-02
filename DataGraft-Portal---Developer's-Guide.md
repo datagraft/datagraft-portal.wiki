@@ -41,18 +41,37 @@ To add support for mouse pointer integration, shared folders, etc. install the G
 
 ### Virtual machine settings
 
-After completing the installation instructions above, please update your settings and configure NAT for communication between your Windows computer and the Ubuntu virtual machine. 
+After completing the installation instructions above, please update your settings and configure NAT for communication between your Windows computer and the Ubuntu virtual machine.
 
-#### Recommended clipboard and display settings: 
+#### Clipboard and display settings: 
 
-* General -> Advanced
-** Shared Clipboard: Bidirection
-* Display
-** Video Memory: 128 MB
+* General -> Advanced -> Shared Clipboard: Bidirection
+* Display -> Video Memory: 128 MB
 
-#### Configure port forwarding:
+#### Port forwarding settings:
 
 * Network -> Adapter 1 -> Advanced -> Port Forwarding
+
+Add the following ports:
+
+* 3000
+
+#### Shared folder settings:
+
+We assume that you clone the GitHub project to a folder location on your Windows computer. In order to be able to run the DataGraft Portal source in your Ubuntu VirtualBox you will need to set up a shared folder:
+
+* Shared Folders -> Add new shared folder
+
+Configure the path to your GitHub folder on your Windows computer:
+
+* Name: GitHub
+* Path: <Path to the GitHub folder on your Windows computer>, e.g. C:\GitHub
+* Auto-mount: Yes
+* Access: Full
+
+The shared folder will be available in your Ubuntu VirtualBox under the folder:
+
+* /media/sf_GitHub/
 
 ## Ruby on Rails installation
 
