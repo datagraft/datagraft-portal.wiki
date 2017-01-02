@@ -32,12 +32,27 @@ Create a Ubuntu virtual machine with the following settings:
 
 Start the VirtualBox machine and select the latest Ubuntu LTS Desktop image that you downloaded as start-up disk and complete the Ubuntu installation.
 
-### VirtualBox and Ubuntu low resolution (640×480) fix
+### Install Guest Additions 
 
-If you experience that your Ubuntu Desktop virtual machine is booting up in a low resolution (640x480) then follow these instructions to resolve the issue:
+To add support for mouse pointer integration, shared folders, etc. install the Guest Additions (see https://www.virtualbox.org/manual/ch04.html) to your virtual machine. The Guest Additions also fixes an issue with Ubuntu booting up in a low resolution (640x480). Follow these instructions:
 
 1. Boot Ubuntu in the VirtualBox, enter username/password in login window.
 2. Go to (VirtualBox) Devices – Insert Guest Additions CD image and complete the installation. See http://linuxlove.eu/virtualbox-and-ubuntu-14-04-low-resolution-640x480-fix/ for further details.
+
+### Virtual machine settings
+
+After completing the installation instructions above, please update your settings and configure NAT for communication between your Windows computer and the Ubuntu virtual machine. 
+
+#### Recommended clipboard and display settings: 
+
+* General -> Advanced
+** Shared Clipboard: Bidirection
+* Display
+** Video Memory: 128 MB
+
+#### Configure port forwarding:
+
+* Network -> Adapter 1 -> Advanced -> Port Forwarding
 
 ## Ruby on Rails installation
 
