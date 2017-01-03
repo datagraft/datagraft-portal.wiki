@@ -6,46 +6,45 @@ Answers to the [Rails for Zombies Tutorial](http://railsforzombies.org/).
 
     z = Zombie.find(1)
 
-Create
-------
-z = Zombie.create
+## Create
 
-Find II
--------
-z = Zombie.last()
+    z = Zombie.create
 
-Query
------
-z = Zombie.order(:name)
+## Find II
 
-Update
-------
-z = Zombie.find(3)
-z.update(graveyard: 'Benny Hills Memorial')
+    z = Zombie.last()
 
-Destroy
--------
-Zombie.delete(3)
+## Query
 
-Level 2
-=======
+    z = Zombie.order(:name)
 
-Create model
-------------
-class Zombie < ActiveRecord::Base
-end
+## Update
 
-Validations I
--------------
-class Zombie < ActiveRecord::Base
-  validates :name, presence: true
-end
+    z = Zombie.find(3)
+    z.update(graveyard: 'Benny Hills Memorial')
 
-Validations II
--------------
-class Zombie < ActiveRecord::Base
-  validates :name, presence: true, uniqueness: true
-end
+## Destroy
+
+    Zombie.delete(3)
+
+# Level 2
+
+## Create model
+
+    class Zombie < ActiveRecord::Base
+    end
+
+## Validations I
+
+    class Zombie < ActiveRecord::Base
+      validates :name, presence: true
+    end
+
+## Validations II
+
+    class Zombie < ActiveRecord::Base
+      validates :name, presence: true, uniqueness: true
+    end
 
 Validations III
 ---------------
