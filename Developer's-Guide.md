@@ -175,6 +175,6 @@ In order to plan new features of the DataGraft Portal we use the online wirefram
 
 We distinguish between three types of branches:
 
-* Feature branch - this is an individual branch created by a team member when implementing new assigned features. Developers are responsible for writing unit tests for their features.
-* Development branch - this is the development branch where we integrate mature code from the feature branches and integration tests are performed. 
-* Master branch - this is the production branch in which production-ready code from the development branch are integrated and made available for new creating new releases.
+* **master** branch: This is the production branch in which production-ready code from the development branch are integrated and made available for new creating new releases.
+* **develop** branch: This is the development branch where we integrate mature code from the feature branches and integration tests are performed. 
+* **feature** branches. These are individual branches created by a team member when implementing new assigned features. Developers are responsible for writing unit tests for their features. When the feature is fully developed and merged with the **develop** branch, the **feature** branch can be deleted.
