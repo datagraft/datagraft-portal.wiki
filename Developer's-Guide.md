@@ -167,4 +167,14 @@ If you are not already familiar with Ruby on Rails we recommend you to go throug
 
 # Contribution procedures
 
+## Wireframes
 
+In order to plan new features of the DataGraft Portal we use the online wireframing tool [myBalsamiq](https://www.mybalsamiq.com/). A series of detailed wireframes (including flows) are created for the DataGraft home page, file page, SPARQL endpoint page and SPARQL queries. Development of these wireframes are then planned using the [GitHub repository issue tracker](https://github.com/datagraft/datagraft-portal/issues), where tasks and milestone releases are defined and assigned to individual members of the development team.
+
+## GitHub branches
+
+We distinguish between three types of branches:
+
+* Feature branch - this is an individual branch created by a team member when implementing new assigned features. Developers are responsible for writing unit tests for their features.
+* Development branch - this is the development branch where we integrate mature code from the feature branches and integration tests are performed. 
+* Master branch - this is the production branch in which production-ready code from the development branch are integrated and made available for new creating new releases.
