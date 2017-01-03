@@ -148,7 +148,22 @@ Download and install the tools listed above.
 
 # Technologies
 
+The DataGraft Portal implementation uses the following technologies in the design and development of the new user interfaces of the portal:
 
+* Ruby on Rails
+* Material Design Lite (MDL) library of CSS
+* HTML or SLIM
+* JavaScript components
+
+If you are not already familiar with Ruby on Rails we recommend you to go through the [Rails for Zombies Tutorial](http://railsforzombies.org/). In case you get stuck (which you should not, well not at least until level 4 or something) you can find solutions to the tutorial exercises [here](https://github.com/datagraft/datagraft-portal/wiki/Rails-for-Zombies-Tutorial).
+
+## Other useful links
+
+* [Ruby on Rails Guides](http://guides.rubyonrails.org/index.html)
+* [MDL components](https://getmdl.io/components/index.html)
+* [CSS Howto](http://www.w3schools.com/css/css_howto.asp)
+* [CSS Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+* [HTML to SLIM converter](http://erb2slim.com/)
 
 # Contribution procedures
 
